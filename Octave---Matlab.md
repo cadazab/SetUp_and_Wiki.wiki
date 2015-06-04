@@ -1,5 +1,3 @@
-<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
-
 # Basic Comands
 
 ###Help 
@@ -235,4 +233,6 @@ y2=x2^3;
 ```
 ###Vectorization
 
-$$h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j}$$
+```latex
+h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j}
+```
