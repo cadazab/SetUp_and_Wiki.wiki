@@ -233,4 +233,4 @@ y2=x2^3;
 ```
 ###Vectorization
 
-![](http://www.sciweavers.org/upload/Tex2Img_1433431595/render.png)
+![](https://latex.codecogs.com/svg.latex?h_{\theta}=\sum_{j=0}^{n}%20\theta_{j}x_{j})
