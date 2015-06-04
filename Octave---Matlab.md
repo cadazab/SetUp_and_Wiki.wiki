@@ -1,3 +1,7 @@
+<head>
+<script type="text/javascript" src="http://latex.codecogs.com/latexit.js"></script>
+</head>
+
 # Basic Comands
 
 ###Help 
@@ -233,8 +237,5 @@ y2=x2^3;
 ```
 ###Vectorization
 
-![](https://latex.codecogs.com/svg.latex?h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j})
+![](http://quicklatex.com/cache3/ql_5579dd04e8fe5d92622eb749686062db_l3.png)
 
-<img src="http://latex.codecogs.com/gif.latex?1+sin(x)" border="0"/>
-
-![](https://latex.codecogs.com/gif.latex?h_{\theta}=\sum_{j=0}^{n}%20\theta_{j}x_{j})
