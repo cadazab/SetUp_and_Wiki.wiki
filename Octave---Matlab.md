@@ -1,3 +1,10 @@
+<head>
+    <script type="text/javascript"
+            src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+    </script>
+</head>
+
+
 # Basic Comands
 
 ###Help 
@@ -231,4 +238,8 @@ function [y1,y2] = SquareAndCube(x1,x2):
 y1=x1^2;
 y2=x2^3;
 ```
+###Vectorization
 
+\\[
+h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j}
+\\]
