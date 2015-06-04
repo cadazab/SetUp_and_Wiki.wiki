@@ -233,4 +233,4 @@ y2=x2^3;
 ```
 ###Vectorization
 
-http://www.sciweavers.org/upload/Tex2Img_1433431595/render.png
+![](http://www.sciweavers.org/upload/Tex2Img_1433431595/render.png)
