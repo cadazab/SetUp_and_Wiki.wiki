@@ -240,6 +240,4 @@ y2=x2^3;
 ```
 ###Vectorization
 
-\\[
-h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j}
-\\]
+\\[h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j}\\]
