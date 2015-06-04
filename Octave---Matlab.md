@@ -40,7 +40,7 @@ M = magic(3) %Returns 3x3 magic square matrix
 M(2:6) %Returns the values from the position 2, to the position 6
 M(2,3) %Returns the value in the second row, third column
 M(2,:) %Returns every element along the second row
-M(:,2) %Returns every element along the second 
+M(:,2) %Returns every element along the second column
 M([1 3],:) %Returns every element along the rows 1 and 3
 M(:,[1 3]) %Returns every element along the columns 1 and 3
 ```
@@ -76,22 +76,23 @@ find (V > 3) %Find elements in the vector bigger than 3
 A+B
 A-B
 A*B %Matix product
-A.*B %Dot product
 A' %Transpose
 pinv(M) %Inverse of the matrix
+dot(A,B) %Dot Product
 ```
 
-###Scalar Operations Examples
+Scalar Operations Examples
 ```matlab
 M+5
-M.*5
-M./5
-5./M
-M.^5
+M*5
+M/5
+5/M
+M.^5 % M^5 = M*M*M*M*M (Matrix Product), M.^5 take each value of the matrix M(i,j) = M(i,j)^5 
 -M
+A.*B % M(i,j) = A(i,j) * B(i,j)
 ```
 
-###Function Operations examples
+Function Operations examples
 ```matlab
 log(M)  
 exp(M)
@@ -180,8 +181,54 @@ M = magic(5);
 imagesc(M), colorbar, colormap gray;
 ```
 
+###Control Statements
 
+####for
+```matlab
+for i=1:10,
+  disp(i);
+end;
+```
 
+the interval can also be taken from a matrix:
+```matlab
+in = 1:10;
+for i=in,
+  disp(in);
+end;
+```
 
+####While
+```matlab
+i = 1;
+while i<=5,
+  disp(i);
+  i=i+1;
+end;
+```
 
+####if
+```matlab
+i = 2;
+if i==1,
+  disp('the value is 1');
+elseif i==2,
+  disp('the value is 2');
+else,
+  disp('the value is not 1 or 2');
+end;
+```
+
+###Define Functions
+```matlab
+function y = Square(x):
+y=x^2;
+```
+
+Wit multiple variables and outputs
+```matlab
+function [y1,y2] = SquareAndCube(x1,x2):
+y1=x1^2;
+y2=x2^3;
+```
 
