@@ -237,5 +237,23 @@ y2=x2^3;
 ```
 ###Vectorization
 
-![](http://quicklatex.com/cache3/ql_5579dd04e8fe5d92622eb749686062db_l3.png)
+![](http://quicklatex.com/cache3/ql_0926b825121fbcb58b6751a1b0982582_l3.png)<br/>
+![](http://quicklatex.com/cache3/ql_9e4b442dead7ae819359b39035dad7dd_l3.png)
+
+To calculate the sum, normally is implemented a loop code like:
+
+```matlab
+sum = 0;
+for j = 1:n+1,
+ sum = sum + theta(j) * x(j)
+end;  
+```
+
+But we can get the same result, more simple and efficient as follows:
+
+```matlab
+sum = theta' * x;
+```
+
+
 
