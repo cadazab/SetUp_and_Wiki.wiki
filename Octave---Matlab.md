@@ -233,4 +233,8 @@ y2=x2^3;
 ```
 ###Vectorization
 
-![](https://latex.codecogs.com/svg.latex?h_{\theta}=\sum_{j=0}^{n}%20\theta_{j}x_{j})
+![](https://latex.codecogs.com/svg.latex?h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j})
+
+<img src="http://latex.codecogs.com/gif.latex?1+sin(x)" border="0"/>
+
+![](https://latex.codecogs.com/gif.latex?h_{\theta}=\sum_{j=0}^{n}%20\theta_{j}x_{j})
