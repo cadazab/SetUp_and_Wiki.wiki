@@ -233,6 +233,4 @@ y2=x2^3;
 ```
 ###Vectorization
 
-```latex
-h_{\theta}=\sum_{j=0}^{n} \theta_{j}x_{j}
-```
+http://www.sciweavers.org/upload/Tex2Img_1433431595/render.png
