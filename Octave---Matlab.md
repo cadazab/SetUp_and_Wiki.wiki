@@ -1,7 +1,23 @@
-<head>
-<script type="text/javascript" src="http://latex.codecogs.com/latexit.js"></script>
-</head>
-
+# Table of Contents
+1. [Help](#help)
+2. [Logical Operations](#logical-operations)
+3. [Change the Promt](#change-the-promt)
+4. [Number Format](#number-format)
+5. [Define Matrix](#define-matrix)
+6. [Matrix Values](#matrix-values)
+7. [Asign Values](#asign-values)
+8. [Concatenate Matrices](#concatenate-matrices)
+9. [Matrix Properties](#matrix-properties)
+9. [Matrix Operations](#matrix-Operations)
+10. [Workspace](#workspace)
+11. [Import Data](#import-Data)
+12. [Save Data](#save-data)
+13. [2D Plot Example](#2d-plot-example)
+14. [Colormap example](#colormap-example)
+15. [Control Statements](#Control-statements)
+16. [Define Functions](#define-functions)
+17. [Vectorization](#vectorization)
+ 
 # Basic Comands
 
 ###Help 
