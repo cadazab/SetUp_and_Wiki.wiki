@@ -15,9 +15,9 @@ git commit -m "<change description>" #Commit changes
 ```
 
 ###Remotes And Branches
-**Remote** reefers to the server where the repository is remotely hosted, for example a **GitHub** server, within Git a remote is identified with a url (The adress of the place in the internet where the information is stored) an a name. It is important to remark that the remote name is different to the repository name. The standard name for a remote is **origin**, but it is possible to assign any name to a remote.
+**Remote** reefers to the server where the repository is remotely hosted, for example a **GitHub** server, within Git a remote is identified with a url (The adress of the place in the internet where the information is stored) and a name. It is important to remark that the remote name is different to the repository name. The standard name for a remote is **origin**, but it is possible to assign any name to a remote.
 
-**Branch**
+**Branch** is like a copy of the repository where you can experiment and do modifications with any risk of damage, but with the complete environment to realize tests, if you for example want to do a new feature, or repair some 
 
 
 
