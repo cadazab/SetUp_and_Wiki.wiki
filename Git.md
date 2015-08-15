@@ -94,6 +94,22 @@ How to do a ***pull request**:
 6. Click 'Send pull request'!
 
 ###Merge
+When you are working on a branch, and you decided that the changes you have made are ready for production, then you want to merge this branch with the **master** branch.
+
+![](https://github.com/cadazab/machine-learning/blob/master/images/merge.png)
+
+ ```bash
+git checkout <BranchName> #Change the branch you're working on
+git merge <BranchName> #Merge a branch into current branch
+git branch -d <BranchName> #Delete a local branch
+git push <REMOTENAME> --delete <BranchName> #Delete a remote branch
+```
+###General GitHub Workflow
+The next diagram show the general workflow in GitHub, if you want to collaborate with someone else repository, the first step before create a branch, will be create a **fork** in your own repository.
+
+[workflow](https://guides.github.com/introduction/flow/index.html)
+
+ 
 
 
 
