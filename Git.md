@@ -33,6 +33,31 @@ git pull <RemoteName> <BranchName> #Pull in changes (Download)
 git push <RemoteName> <BranchName> #Push changes (Upload)
 ```
 
-###Clone and Fork
+###Fork and Clone
+When you **fork** a repository, you're creating a copy of it on your GitHub account. Your fork begins its life as a remote repository. Forks are used for creating your own version of a project or contributing back fixes or features to the original project.
+
+To **fork++, go to that site of the repository and click the fork button at the top right. 
+
+If you want to work on the repository locally, you can clone it:
+
+```bash
+git clone <URL>
+```
+
+After the **fork** and **clone** of a repository, you will continue working in your remote, then if you want to have the last changes from the original repository, you have to add a new remote (the remote of the original repository). This remote is commonly called **upstream**.
+
+ ```bash
+git remote add upstream <URL>
+git remote -v #View remote connections
+```
+
+**Remark:** it is not possible to push in this new remote, because you can not modify someone else repository without authorization, you just can pull.
+
+![](https://github.com/cadazab/machine-learning/blob/master/images/fork.png)
+
+
+
+
+
 
 
