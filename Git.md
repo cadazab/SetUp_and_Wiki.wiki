@@ -14,7 +14,7 @@ git add. #Add all files changes
 git commit -m "<change description>" #Commit changes
 ```
 
-###Remotes and Branches concepts
+###Remotes and Branches 
 **Remote** reefers to the server where the repository is remotely hosted, for example a **GitHub** server, within Git a remote is identified with a url (The adress of the place in the internet where the information is stored) and a name. It is important to remark that the remote name is different to the repository name. The standard name for a remote is **origin**, but it is possible to assign any name to a remote.
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/remotes.png)
@@ -23,7 +23,7 @@ git commit -m "<change description>" #Commit changes
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/branches.png)
 
-###Remote
+###Remote configuration
 ```bash
 git config --global user.username <UserName> #Add your Github account
 git remote add <RemoteName> <URL> #Add a remote connection
@@ -54,6 +54,23 @@ git remote -v #View remote connections
 **Remark:** it is not possible to push in this new remote, because you can not modify someone else repository without authorization, you just can pull.
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/fork.png)
+
+###Create and work on a branch
+ ```bash
+git remote add upstream <URL>
+git branch <BranchName> #Create a new branch
+git checkout <BranchName> #Move onto a branch 
+git branch #List the branches
+git branch -m <NewBranchName> #Rename a branch you're currently on
+git status #Verify what branch you're working on
+```
+
+You can create and switch to a branch in one line:
+ ```bash
+git checkout -b <BranchName>
+```
+
+
 
 
 
