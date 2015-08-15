@@ -109,11 +109,12 @@ The next diagram show the general workflow in GitHub, if you want to collaborate
 
 [workflow](https://guides.github.com/introduction/flow/index.html)
 
-###Caching your GitHub password in Git
+###Caching your GitHub password in Git (Linux)
 ```bash
 git config --global credential.helper cache #Set git to use the credential memory cache
 git config --global credential.helper 'cache --timeout=3600' #Set the cache to timeout after 1 hour (setting is in seconds)
 ```
+
 
 
 
