@@ -1,3 +1,17 @@
+# Table of Contents
+1. [Start and configure a new repository](#start-and-configure-a-new-repository)
+2. [Commit changes](#commit-changes)
+3. [Remotes and Branches](#remotes-and-branches)
+4. [Remote configuration](#remote-configuration)
+5. [Fork and Clone](#fork-and-clone)
+6. [Create and work on a branch](#create-and-clone)
+7. [Collaborators](#collaborators)
+8. [Pull Requests] (#pull-requests)
+9. [Merge](#merge)
+10. [General GitHub Workflow](#general-workflow)
+11. [Caching your GitHub password in Git](caching-your-github-password-in-git)
+
+
 ###Start and configure a new repository 
 ```bash
 git init #inside the repository folder
@@ -109,13 +123,13 @@ The next diagram show the general workflow in GitHub, if you want to collaborate
 
 [workflow](https://guides.github.com/introduction/flow/index.html)
 
-###Caching your GitHub password in Git (Linux)
+###Caching your GitHub password in Git
+The commands bellow work only in **linux**, to see how to do it in other OS, follow the next [link](https://help.github.com/articles/caching-your-github-password-in-git/)
+
 ```bash
 git config --global credential.helper cache #Set git to use the credential memory cache
 git config --global credential.helper 'cache --timeout=3600' #Set the cache to timeout after 1 hour (setting is in seconds)
 ```
-
-
 
 
 
