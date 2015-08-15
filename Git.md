@@ -19,11 +19,11 @@ git commit -m "<change description>" #Commit changes
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/remotes.png)
 
-**Branch** is like a copy of the repository where you can experiment and do modifications with any risk of damage, but with the complete environment to realize tests. It is useful in cases like; do a new feature, or repair some issue. The name of the principal or producction Branch is *Master*.
+**Branch** is like a copy of the repository where you can experiment and do modifications with any risk of damage, but with the complete environment to realize tests. It is useful in cases like; do a new feature, or repair some issue. The name of the principal or producction Branch is **Master**.
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/branches.png)
 
-###Github
+###Remote
 ```bash
 git config --global user.username <UserName> #Add your Github account
 git remote add <RemoteName> <URL> #Add a remote connection
@@ -32,3 +32,7 @@ git remote -v #View remote conections
 git pull <RemoteName> <BranchName> #Pull in changes (Download)
 git push <RemoteName> <BranchName> #Push changes (Upload)
 ```
+
+###Clone and Fork
+
+
