@@ -70,7 +70,30 @@ You can create and switch to a branch in one line:
 git checkout -b <BranchName>
 ```
 
+###Collaborators
+**Collaborators** are other GitHub users who are given permission to make edits to a repository owned by someone else. To add collaborators to a project, visit the repository's GitHub page and click the 'Settings' icon on the right side menu. Then select the 'Collaborators' tab. Type in the username to add and click 'Add'.
 
+If you are working with other people, it is important to stay up to date with the latest state.
+
+ ```bash
+git fetch --dry-run #See changes to the remote before you pull in
+git pull <RemoteName> <RemoteBrach> #Pull in changes
+```
+
+###Pull Requests 
+When you make changes and improvements to a project you've forked, often you'll want to send those changes to the maintainer of the original and request that they pull the changes into the original so that everyone can benefit from the updates - that's a ***pull request***.
+
+![](https://github.com/cadazab/machine-learning/blob/master/images/pullrequest.png)
+
+How to do a ***pull request**:
+1. Visit the original repository you forked on GitHub
+2. Click 'Pull request' on the right-side menu, then 'New pull request'.
+3. Select the branch with the changes you want to submit.
+4. Click 'Create pull request'
+5. Add a title and description to the changes you're suggesting the original author pull in.
+6. Click 'Send pull request'!
+
+###Merge
 
 
 
