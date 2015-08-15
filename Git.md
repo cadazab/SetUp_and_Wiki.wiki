@@ -4,12 +4,12 @@
 3. [Remotes and Branches](#remotes-and-branches)
 4. [Remote configuration](#remote-configuration)
 5. [Fork and Clone](#fork-and-clone)
-6. [Create and work on a branch](#create-and-clone)
+6. [Create and work on a branch](#create-and-work-on-a-branch)
 7. [Collaborators](#collaborators)
 8. [Pull Requests] (#pull-requests)
 9. [Merge](#merge)
-10. [General GitHub Workflow](#general-workflow)
-11. [Caching your GitHub password in Git](caching-your-github-password-in-git)
+10. [General GitHub Workflow](#general-github-workflow)
+11. [Caching your GitHub password in Git](#caching-your-github-password-in-git)
 
 
 ###Start and configure a new repository 
