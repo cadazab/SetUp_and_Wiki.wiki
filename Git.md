@@ -14,7 +14,7 @@ git add. #Add all files changes
 git commit -m "<change description>" #Commit changes
 ```
 
-###Remotes And Branches
+###Remotes and Branches concepts
 **Remote** reefers to the server where the repository is remotely hosted, for example a **GitHub** server, within Git a remote is identified with a url (The adress of the place in the internet where the information is stored) and a name. It is important to remark that the remote name is different to the repository name. The standard name for a remote is **origin**, but it is possible to assign any name to a remote.
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/remotes.png)
