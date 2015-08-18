@@ -17,6 +17,7 @@
 15. [Control Statements](#control-statements)
 16. [Define Functions](#define-functions)
 17. [Vectorization](#vectorization)
+18. [Function fminun](#function-fminun)
  
 # Basic Comands
 
@@ -292,3 +293,7 @@ The @ is used in Octave/Matlab to pass functions into other functions. [more inf
 2. The function evaluated in these **x**
 3. Integer identifying the reason the algorithm terminated, for further documentation follow the [link](http://de.mathworks.com/help/optim/ug/fminunc.html)
 
+####Example
+```matlab
+[theta, J, exit_flag] = fminunc(@(t)(costFunctionReg(t, X, y, lambda)), initial_theta, options);
+```
