@@ -277,23 +277,25 @@ Find minimum of unconstrained multivariable function. The general use example:
 ```matlab
 options = optimset('GradObj', 'on', 'MaxIter', 400);
 
-[x, f, exit_flag] = fminunc( @mifun(x), initial_x, options);
+[x, f, exit_flag] = fminunc(@mifun(x), gradient, initial_x, options);
 ```
 **GradObj**: Allows to introduce into the function the gradient.
 **MaxIter**: Set the maximum number of iterations in the optimization process.
 
 ####The arguments of the function:
 1. A function with a variable **x**, where **x** is a vector or a matrix. 
-The @ is used in Octave/Matlab to pass functions into other functions. [more information](http://de.mathworks.com/help/matlab/ref/function_handle.html) 
 2. The initial value of **x** to start the minimization iteration.
 3. options.
+
+**Note:** The @ is used in Octave/Matlab to pass functions into other functions. [more information](http://de.mathworks.com/help/matlab/ref/function_handle.html) 
+Example used in **ex2_reg.m**:
+```matlab
+@(t)(costFunctionReg(t, X, y, lambda)
+```
+In this case we define a function @(t) passing the parameter t into another function.
 
 ####Return Values   
 1. The value of **x** in the function local minimum.
 2. The function evaluated in these **x**
 3. Integer identifying the reason the algorithm terminated, for further documentation follow the [link](http://de.mathworks.com/help/optim/ug/fminunc.html)
 
-####Example
-```matlab
-[theta, J, exit_flag] = fminunc(@(t)(costFunctionReg(t, X, y, lambda)), initial_theta, options);
-```
