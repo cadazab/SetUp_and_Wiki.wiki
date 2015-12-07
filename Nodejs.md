@@ -1,4 +1,4 @@
-## String Functions
+### String Functions
 
 ```node
 var string = "Hello World"
@@ -15,7 +15,7 @@ string.replace('str1', 'str2')
 ```
 search 'str1' into the string, and replaces with 'str2'.
 
-##Number Functions
+###Number Functions
 ```node
 var number = 1234
 ```
@@ -29,7 +29,7 @@ Math.round(number)
 n.toString()
 ```
 
-## Conditional statements
+### Konditional statements
 
 #### If
 ```node
@@ -46,7 +46,7 @@ for(var i = initialValue; i<limit; i++){
 }
 ```
 
-## Arrays
+### Arrays
 Define with values
 ```node
 var numbers= [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
@@ -78,4 +78,3 @@ for(var i=0; i<numbers.length;i++){
     pets[i]= pets[i]+1
 }
 ```
-
