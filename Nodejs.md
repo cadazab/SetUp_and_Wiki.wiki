@@ -33,9 +33,36 @@ n.toString()
 
 #### If
 ```node
-if(CONDITION){
-  STATEMENT
+if(condition){
+  action
 }
 ```
+The condition return a boolean value, 'True' or 'False',  if the value is 'True', the action is executed.
+
+####For
+```node
+for(var i = initialValue; i<limit; i++){
+    action 
+}
+```
+
+## Arrays
+Define with values
+```node
+var numbers= [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
+
+#### Filtering
+```node
+var filtered = numbers.filter(function evenNumbers (number) {  
+       return (number % 2 == 0);  
+     });
+```
+
+#### Accesing array values
+```node
+numbers[1]
+```
+Return the second element of the **numbers** array, the key of the first element is **0**.
 
 
