@@ -65,4 +65,17 @@ numbers[1]
 ```
 Return the second element of the **numbers** array, the key of the first element is **0**.
 
+#### Looping through arrays
+If you want to use the entries
+```node
+numbers.forEach(function(entry) {
+    console.log(entry)
+});
+```
+If you want to modify the entries
+```node
+for(var i=0; i<numbers.length;i++){
+    pets[i]= pets[i]+1
+}
+```
 
