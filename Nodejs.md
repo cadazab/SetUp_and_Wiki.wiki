@@ -15,23 +15,23 @@ string.replace('str1', 'str2')
 ```
 search 'str1' into the string, and replaces with 'str2'.
 
-###Number Functions
+### Number Functions
 ```node
 var number = 1234
 ```
-#### Round
+**Round**
 ```node
 Math.round(number)
 ```
 
-#### Convert into a string
+**Convert into a string**
 ```node
 n.toString()
 ```
 
 ### Konditional statements
 
-#### If
+**If**
 ```node
 if(condition){
   action
@@ -39,7 +39,7 @@ if(condition){
 ```
 The condition return a boolean value, 'True' or 'False',  if the value is 'True', the action is executed.
 
-####For
+**For**
 ```node
 for(var i = initialValue; i<limit; i++){
     action 
@@ -52,21 +52,20 @@ Define with values
 var numbers= [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 ```
 
-#### Filtering
+**Filtering**
 ```node
 var filtered = numbers.filter(function evenNumbers (number) {  
        return (number % 2 == 0);  
      });
 ```
 
-#### Accesing array values
+**Accesing array values**
 ```node
 numbers[1]
 ```
 Return the second element of the **numbers** array, the key of the first element is **0**.
 
-#### Looping through arrays
-If you want to use the entries
+**If you want to use the entries**
 ```node
 numbers.forEach(function(entry) {
     console.log(entry)
