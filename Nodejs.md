@@ -3,13 +3,13 @@
 ```node
 var string = "Hello World"
 ```
-#### Length
+**Length**
 ```node
 string.length
 ```
 return the number of positions that compose a string.
 
-#### Replace
+**Replace**
 ```node
 string.replace('str1', 'str2')
 ```
