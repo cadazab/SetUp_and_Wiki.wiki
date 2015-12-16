@@ -134,3 +134,20 @@ Example 2:
  })();
 ```
 The output is **a: 1, b: 8,c: 6**
+
+###Command-line arguments
+You can access command-line arguments via the global process object. The  
+process object has an **argv** property which is an array containing the 
+complete command-line. As a example, a program that simply contents:
+```node
+console.log(process.argv) 
+```
+Return the next result:
+```node
+[ 'node', '/path/to/your/program.js', '1', '2', '3' ]  
+```
+When is call in the next way:
+```node
+node program.js 1 2 3
+```
+
