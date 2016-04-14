@@ -10,6 +10,7 @@
 9. [Merge](#merge)
 10. [General GitHub Workflow](#general-github-workflow)
 11. [Caching your GitHub password in Git](#caching-your-github-password-in-git)
+12. [Recomended links](#recomended-links)
 
 
 ###Start and configure a new repository 
@@ -131,6 +132,8 @@ git config --global credential.helper cache #Set git to use the credential memor
 git config --global credential.helper 'cache --timeout=3600' #Set the cache to timeout after 1 hour (setting is in seconds)
 ```
 
+###Recomended links
+[GitBook](https://git-scm.com/book/en/v2)
 
 
 
