@@ -133,7 +133,8 @@ max(max(M)) %Return maximum value of M
 ```matlab
 who %Shows the matrices they are currently in the workspace
 whos %Detailed view of the matrices in the workspace
-Clear M %remove the matrix M from the workspace
+clear M %removes the matrix M from the workspace
+clear %removes all the elements from the workspace
 ```
 
 ###Import Data
@@ -142,6 +143,7 @@ pwd %shows the Path Working Directory
 cd 'Directory' %Change to Directory
 ls %List all files and folders in the current path
 load Datafile.dat %load a matrix from a dat file
+load data.mat %load data from an octave/matlab file
 import::csv('Datafile.csv', ';') %load a matrix from a csv file separated by ;
 ```
 
@@ -149,6 +151,7 @@ import::csv('Datafile.csv', ';') %load a matrix from a csv file separated by ;
 ```matlab
 save File.mat M %Save the matrix M into the file 
 save File.txt M -ascii %Save to text file
+save File.mat %save all the elements from the workspace
 ```
 
 ###2D Plot Example
