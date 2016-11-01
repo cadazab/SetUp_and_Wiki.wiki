@@ -110,7 +110,7 @@ M/5
 5/M
 M.^5 % M^5 = M*M*M*M*M (Matrix Product), M.^5 take each value of the matrix M(i,j) = M(i,j)^5 
 -M
-A.*B % M(i,j) = A(i,j) * B(i,j)
+A.*B % Elemet-wise multiplication M(i,j) = A(i,j) * B(i,j)
 ```
 
 Function Operations examples
