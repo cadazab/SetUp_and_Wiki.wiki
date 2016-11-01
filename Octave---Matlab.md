@@ -7,7 +7,7 @@
 6. [Matrix Values](#matrix-values)
 7. [Asign Values](#asign-values)
 8. [Concatenate Matrices](#concatenate-matrices)
-9. [Matrix Properties](#matrix-properties)
+9. [Matrix Information](#matrix-information)
 9. [Matrix Operations](#matrix-operations)
 10. [Workspace](#workspace)
 11. [Import Data](#import-data)
@@ -64,6 +64,7 @@ M(2,:) %Returns every element along the second row
 M(:,2) %Returns every element along the second column
 M([1 3],:) %Returns every element along the rows 1 and 3
 M(:,[1 3]) %Returns every element along the columns 1 and 3
+M(:) %Return all the elements of M in a single vector
 ```
 
 ###Asign Values 
@@ -81,13 +82,12 @@ C = [A B] %Add B values to A like new columns
 C = [A; B] %Add B values to A like new rows
 ```
 
-###Matrix Properties
+###Matrix Information
 ```matlab
 size(M) %Return the number of rows and columns of M
 size(M,1) %Return the number of rows of M
 size(M,2) %Return the number of columns of M
 length(M) %Reurn the size of the longer dimension
-M(:) %Return all the elements of M in a single vector
 find (V > 3) %Find elements in the vector bigger than 3
 [r,c] = find(M > 3) %Find elements in the Matrix bigger than 3
 ```
