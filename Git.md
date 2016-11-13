@@ -27,6 +27,11 @@ git diff #Show the difference between the file now and how it was at your last c
 git add <FileName> #Add 
 git add. #Add all files changes
 git commit -m "<change description>" #Commit changes
+git commit -am "<change description>" #by using the -a switch with the commit command to automatically
+           "add" changes from all known files (i.e. all files that are already
+           listed in the index) and to automatically "rm" files in the index
+           that have been removed from the working tree, and then perform the
+           actual commit
 ```
 
 ###Remotes and Branches 
@@ -134,7 +139,6 @@ git config --global credential.helper 'cache --timeout=3600' #Set the cache to t
 
 ###Recomended links
 [GitBook](https://git-scm.com/book/en/v2)
-
 
 
 
