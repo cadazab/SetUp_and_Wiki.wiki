@@ -13,14 +13,14 @@
 12. [Recomended links](#recomended-links)
 
 
-###Start and configure a new repository 
+### Start and configure a new repository 
 ```bash
 git init #inside the repository folder
 git config --global user.name <Name>
 git config --global user.email <email@example>
 ```
 
-###Commit changes
+### Commit changes
 ```bash
 git status #It displays files where changes have been made
 git diff #Show the difference between the file now and how it was at your last commit
@@ -34,7 +34,7 @@ git commit -am "<change description>" #by using the -a switch with the commit co
            actual commit
 ```
 
-###Remotes and Branches 
+### Remotes and Branches 
 **Remote** reefers to the server where the repository is remotely hosted, for example a **GitHub** server, within Git a remote is identified with a url (The adress of the place in the internet where the information is stored) and a name. It is important to remark that the remote name is different to the repository name. The standard name for a remote is **origin**, but it is possible to assign any name to a remote.
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/remotes.png)
@@ -43,7 +43,7 @@ git commit -am "<change description>" #by using the -a switch with the commit co
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/branches.png)
 
-###Remote configuration
+### Remote configuration
 ```bash
 git config --global user.username <UserName> #Add your Github account
 git remote add <RemoteName> <URL> #Add a remote connection
@@ -53,7 +53,7 @@ git pull <RemoteName> <BranchName> #Pull in changes (Download)
 git push <RemoteName> <BranchName> #Push changes (Upload)
 ```
 
-###Fork and Clone
+### Fork and Clone
 When you **fork** a repository, you're creating a copy of it on your GitHub account. Your fork begins its life as a remote repository. Forks are used for creating your own version of a project or contributing back fixes or features to the original project.
 
 To **fork++, go to that site of the repository and click the fork button at the top right. 
@@ -75,7 +75,7 @@ git remote -v #View remote connections
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/fork.png)
 
-###Create and work on a branch
+### Create and work on a branch
  ```bash
 git remote add upstream <URL>
 git branch <BranchName> #Create a new branch
@@ -90,7 +90,7 @@ You can create and switch to a branch in one line:
 git checkout -b <BranchName>
 ```
 
-###Collaborators
+### Collaborators
 **Collaborators** are other GitHub users who are given permission to make edits to a repository owned by someone else. To add collaborators to a project, visit the repository's GitHub page and click the 'Settings' icon on the right side menu. Then select the 'Collaborators' tab. Type in the username to add and click 'Add'.
 
 If you are working with other people, it is important to stay up to date with the latest state.
@@ -100,7 +100,7 @@ git fetch --dry-run #See changes to the remote before you pull in
 git pull <RemoteName> <RemoteBrach> #Pull in changes
 ```
 
-###Pull Requests 
+### Pull Requests 
 When you make changes and improvements to a project you've forked, often you'll want to send those changes to the maintainer of the original and request that they pull the changes into the original so that everyone can benefit from the updates - that's a ***pull request***.
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/pullrequest.png)
@@ -113,7 +113,7 @@ How to do a ***pull request**:
 5. Add a title and description to the changes you're suggesting the original author pull in.
 6. Click 'Send pull request'!
 
-###Merge
+### Merge
 When you are working on a branch, and you decided that the changes you have made are ready for production, then you want to merge this branch with the **master** branch.
 
 ![](https://github.com/cadazab/machine-learning/blob/master/images/merge.png)
@@ -124,12 +124,12 @@ git merge <BranchName> #Merge a branch into current branch
 git branch -d <BranchName> #Delete a local branch
 git push <REMOTENAME> --delete <BranchName> #Delete a remote branch
 ```
-###General GitHub Workflow
+### General GitHub Workflow
 The next diagram show the general workflow in GitHub, if you want to collaborate with someone else repository, the first step before create a branch, will be create a **fork** in your own repository.
 
 [workflow](https://guides.github.com/introduction/flow/index.html)
 
-###Caching your GitHub password in Git
+### Caching your GitHub password in Git
 The commands bellow work only in **linux**, to see how to do it in other OS, follow the next [link](https://help.github.com/articles/caching-your-github-password-in-git/)
 
 ```bash
@@ -137,7 +137,7 @@ git config --global credential.helper cache #Set git to use the credential memor
 git config --global credential.helper 'cache --timeout=3600' #Set the cache to timeout after 1 hour (setting is in seconds)
 ```
 
-###Recomended links
+### Recomended links
 [GitBook](https://git-scm.com/book/en/v2)
 
 
