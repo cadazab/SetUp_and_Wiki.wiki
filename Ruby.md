@@ -1,6 +1,31 @@
 # Ruby Basics
 
-[TOC]
+- [Ruby Basics](#ruby-basics)
+  * [Flow of Control](#flow-of-control)
+    + [Standard](#standard)
+    + [Modifier Form](#modifier-form)
+    + [Ternary Operator](#ternary-operator)
+  * [True/False](#true-false)
+  * [Triple equal](#triple-equal)
+  * [Case Expressions](#case-expressions)
+  * [Methods](#methods)
+    + [Predicate Methods ?](#predicate-methods--)
+    + [Replace Methods !](#replace-methods--)
+    + [Default Arguments](#default-arguments)
+    + [Splat](#splat)
+  * [Blocks](#blocks)
+    + [Coding with blocks](#coding-with-blocks)
+      - [Implicit](#implicit)
+      - [Explicit](#explicit)
+  * [Files](#files)
+    + [Reading from file](#reading-from-file)
+    + [Writing to File](#writing-to-file)
+  * [Handling Exceptions](#handling-exceptions)
+  * [Strings](#strings)
+    + [Single and Double quoted strings](#single-and-double-quoted-strings)
+    + [Interpolation](#interpolation)
+    + [Multile string](#multile-string)
+  * [Symbols](#symbols)
 
 ## Flow of Control
 
