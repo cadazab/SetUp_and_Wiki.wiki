@@ -1,27 +1,6 @@
-
-
 # Ruby Basics
 
-<!-- TOC START min:2 max:3 link:true update:true -->
-  - [Flow of Control](#flow-of-control)
-    - [Standard](#standard)
-    - [Modifier Form](#modifier-form)
-    - [Ternary Operator](#ternary-operator)
-  - [True/False](#truefalse)
-  - [Triple equal](#triple-equal)
-  - [Case Expressions](#case-expressions)
-  - [Methods](#methods)
-    - [Predicate Methods](#predicate-methods)
-    - [Default Arguments](#default-arguments)
-    - [Splat](#splat)
-  - [Blocks](#blocks)
-    - [Coding with blocks](#coding-with-blocks)
-  - [Files](#files)
-    - [Reading from file](#reading-from-file)
-    - [Writing to File](#writing-to-file)
-  - [Handling Exceptions](#handling-exceptions)
-
-<!-- TOC END -->
+[TOC]
 
 ## Flow of Control
 
