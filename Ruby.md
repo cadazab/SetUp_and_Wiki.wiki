@@ -1,3 +1,5 @@
+
+
 # Ruby Basics
 
 <!-- TOC START min:2 max:3 link:true update:true -->
@@ -184,7 +186,7 @@ def divide(one, two)
 end
 ```
 
-### Predicate Methods
+### Predicate Methods ?
 
 For convention return a boolean, it is a true/false question about an object
 
@@ -193,6 +195,18 @@ def can_divide_by?(number)
     return false if number.zero?
     true
 end
+```
+
+### Replace Methods !
+
+modify the original variable instead of returning a modified version
+
+```ruby
+fruit = "orange"
+fruit.capitalize!
+
+puts fruit
+# => Orange
 ```
 
 ### Default Arguments
@@ -315,4 +329,38 @@ rescue Exception => e
   puts e.message
   puts "Let's pretend this didn't happen"
 end
+```
+
+## Strings
+
+### Single and Double quoted strings
+
+Single quoted strings are literal, and doesn't interpret special characters like **\n** or  **\t**. Double quoted interpret especial characters 
+
+### Interpolation
+
+```ruby
+def multiply(one, two)
+    "#{one} multiplied by #{two} equals #{one * two}"
+end
+///
+puts multiply(5,3)
+#-> 5 multiplied by 3 equals 15
+```
+
+### Multile string
+Use **Q** for double_quotation and **q** sor single quotation
+```ruby
+%Q{mutiline 
+   string}
+```
+
+## Symbols
+
+Are identifiers common used to represent method and instance variable names. They are immutable, wich means that every symbol is unique, and it can not be changed.
+**Strings are for data andsymbols are for identity**
+
+looks like:
+```ruby
+:symbol
 ```
